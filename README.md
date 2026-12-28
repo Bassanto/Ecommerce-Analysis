@@ -22,21 +22,16 @@ traffic sources drive the most valuable customers.
 Columns and what they signify:
 
 - Event_id:	Unique identifier for each individual event
-- User_id:	Identifies which user performed the action It is used to track a user across the funnel
-- Event_type:	The specific action taken (page_view, add_to_cart, checkout_start, payment_info, purchase) .This is your funnel stage indicator
-- Eent_date:	Full timestamp (date + time, down to fractional seconds) of when the event occurred — enables time-to-conversion analysis
+- User_id:	Identifies which user performed the action 
+- Event_type:	The specific action taken (page_view, add_to_cart, checkout_start, payment_info, purchase) .
+- Event_date:	Full timestamp (date + time, down to fractional seconds) of when the event occurred — enables time-to-conversion analysis
 - Product_id:	Identifies which product the event relates to (e.g. which product was viewed/added/purchased)
 - Amount:	Revenue value which only populated (non-NULL) on purchase events, NULL for all other event types, since only a purchase has a monetary value
-- Traffic_source:	How the user arrived (organic, social, paid_ads, email) . It is used for channel attribution
-- Week_day:	Day of the week the event occurred . It is used for day-of-week performance analysis.
+- Traffic_source:	How the user arrived (organic, social, paid_ads, email) . 
+- Week_day:	Day of the week the event occurred . 
 
-## Key Questions
-
-- Where do users drop off in the sales funnel?
-- Which traffic sources convert best, and which drive the most volume?
-- How long does it take users to move through each funnel stage?
-- What is the revenue and order trend over the last 30 days?
-- Which day of the week performs best for each traffic source?
+## Business Question
+Customer acquisition has increased, but revenue has not grown in line with it. The business needs to understand why customers growth aren't translating into proportionate revenue and and how can the business optimize its traffic sources and sales funnel to increase revenue?
 
 ## Tools I used
 For my analysis in the e-commerce business, I made good use of various tools such as:
@@ -99,25 +94,16 @@ efficiently traffic is being converted into revenue.
 
 **File:** [Revenue Trend Analysis](04_revenue_trend.sql/)
 
-## What I Learnt
 
-- **Complex Querying:** I strengthened advanced SQL skills, including 
-  CTEs, WHERE clauses, and the DATEADD function to limit analysis to the 
-  last 30 days. I also became comfortable using CASE statements for 
-  conditional logic both for conditional aggregation (e.g. counting 
-  or summing only when a condition is met) and for custom sort ordering.
-- **Aggregation Functions:** I gained a solid grasp of aggregation 
-  functions including AVG(), COUNT(), SUM(), and MIN(), among others.
-- **Analytical Thinking:** This project sharpened my ability to think 
-  critically like an analyst. Solid business analysis requires strong 
-  analytical thinking, which this project helped me develop and apply.
-
-  ## Insights and Recommendations
+  ## Analysis and Recommendations
 1.*Sales Funnel Analysis*:
 
+This analysis uncovers customer behavior through the sales 
+funnel , tracking how many users visit the website and their successive 
+numbers at each stage, down to final purchase.
+
 The initial stage of the funnel (view to cart) experienced a steep 
-drop-off, with only 31% of visitors adding a product to cart which is  normal 
-in the real world, as many visitors browse without intent to buy. 
+drop-off, with only 31% of visitors adding a product to cart which is  normal , as many visitors browse without intent to buy. 
 However, the final stage showed strong purchase intent, with very few 
 users abandoning between payment and purchase.
 
@@ -125,10 +111,11 @@ users abandoning between payment and purchase.
 bring in higher-intent visitors, to reduce the volume of uninterested 
 users who drop off at the viewing stage and drive down the view-to-cart 
 rate.
+**File:** [Sales Funnel Analysis](01_sales_funnel.sql/)
 
 2.*Traffic Source*: 
 
-Email has the highest conversion efficiency (62% view-to-cart, 
+The finding indicates that email has the highest conversion efficiency (62% view-to-cart, 
 33% overall), despite driving the lowest volume of the four sources. 
 Social drives strong traffic (1,253 views) but converts worst (only 13% 
 overall), making it the weakest channel per visitor. Sunday and Monday 
@@ -151,6 +138,19 @@ Out of 4,268 visitors, 708 converted to buyers
 (~16.6% conversion), generating $76,037.93 in revenue at an average 
 order value of $107.40. Revenue per visitor stands at $17.82, showing 
 meaningful room to grow either the conversion rate or the visitor base.
+
+## What I Learnt
+
+- **Complex Querying:** I strengthened advanced SQL skills, including 
+  CTEs, WHERE clauses, and the DATEADD function to limit analysis to the 
+  last 30 days. I also became comfortable using CASE statements for 
+  conditional logic both for conditional aggregation (e.g. counting 
+  or summing only when a condition is met) and for custom sort ordering.
+- **Aggregation Functions:** I gained a solid grasp of aggregation 
+  functions including AVG(), COUNT(), SUM(), and MIN(), among others.
+- **Analytical Thinking:** This project sharpened my ability to think 
+  critically like an analyst. Solid business analysis requires strong 
+  analytical thinking, which this project helped me develop and apply.
 
 ## Closing Thoughts
 

@@ -114,6 +114,10 @@ rate.
 **File:** [Sales Funnel Analysis](01_sales_funnel.sql/)
 
 2.*Traffic Source*: 
+The result shows customers gained from each traffic source, alongside 
+their path through the sales funnel. This is essential to pinpoint traffic 
+sources with strong potential to convert to purchase, versus those that 
+do not convert efficiently.
 
 The finding indicates that email has the highest conversion efficiency (62% view-to-cart, 
 33% overall), despite driving the lowest volume of the four sources. 
@@ -128,6 +132,7 @@ traffic volume. Investigate why social underperforms (targeting, offer
 mismatch, or traffic quality) before increasing spend there. Schedule 
 campaigns and promotions around Sunday–Monday to capture peak traffic.
 
+**File:** [Traffic Source Analysis](02_traffic_source.sql/)
 3.*Time to Conversion*:
 
 There is no problem with the time taken at the funnel stages as it takes only average of 24 mins to execute.
@@ -138,7 +143,7 @@ Out of 4,268 visitors, 708 converted to buyers
 (~16.6% conversion), generating $76,037.93 in revenue at an average 
 order value of $107.40. Revenue per visitor stands at $17.82, showing 
 meaningful room to grow either the conversion rate or the visitor base.
-
+**File:** [Revenue Trend Analysis](04_revenue_trend.sql/)
 ## What I Learnt
 
 - **Complex Querying:** I strengthened advanced SQL skills, including 

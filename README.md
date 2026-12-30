@@ -45,55 +45,6 @@ For my analysis in the e-commerce business, I made good use of various tools suc
 - **Git and GitHub:** Used for version control and to host the project 
   publicly, making the analysis and code accessible for review.
 
- ## The Analysis
-  Each query in this analysis was specific to solve different key problem in the e-commerce business. 
-
-## 1. Sales Funnel Analysis
-
-This analysis was aimed at examining customer behavior through the sales 
-funnel , tracking how many users visit the website and their successive 
-numbers at each stage, down to final purchase.
-
-I also calculated the conversion rate between each consecutive stage in 
-the funnel, to see what percentage of users successfully moved from one 
-stage to the next.
-
-**File:** [Sales Funnel Analysis](01_sales_funnel.sql/)
-
-## 2. Traffic Source Analysis
-
-This analysis shows customers gained from each traffic source, alongside 
-their path through the sales funnel. This is essential to pinpoint traffic 
-sources with strong potential to convert to purchase, versus those that 
-do not convert efficiently.
-
-I also performed a conversion analysis to determine the number of 
-customers who eventually purchased from each traffic source. This helps 
-identify which traffic source to maximize investment in, and which to 
-scale back.
-
-Finally, I performed a weekday traffic analysis, aimed at identifying 
-which day brings in the most viewers to the website from each traffic 
-source.
-
-**File:** [Traffic Source Analysis](02_traffic_source.sql/)
-
-## 3. Time-to-Conversion Analysis
-
-This analysis measures the average time customers spend on the 
-e-commerce website before eventually purchasing. It helps identify any 
-potential bottlenecks in the funnel stages that could be causing delays and potentially leading to customer loss.
-
-**File:**[Time Conversion Analysis](03_time_conversion.sql/)
-
-## 4. Revenue and Order Trend Analysis
-
-This analysis tracks overall revenue, order volume, and per-unit 
-monetization metrics over the last 30 days, to understand how 
-efficiently traffic is being converted into revenue.
-
-**File:** [Revenue Trend Analysis](04_revenue_trend.sql/)
-
 
   ## Analysis and Recommendations
 1.*Sales Funnel Analysis*:
@@ -101,6 +52,9 @@ efficiently traffic is being converted into revenue.
 This analysis uncovers customer behavior through the sales 
 funnel , tracking how many users visit the website and their successive 
 numbers at each stage, down to final purchase.
+
+
+<img width="1124" height="100" alt="Screenshot 2026-12-30 170329" src="https://github.com/user-attachments/assets/711648b1-ff19-47d4-9ef8-cedfab651147" />
 
 The initial stage of the funnel (view to cart) experienced a steep 
 drop-off, with only 31% of visitors adding a product to cart which is  normal , as many visitors browse without intent to buy. 
@@ -114,17 +68,22 @@ rate.
 **File:** [Sales Funnel Analysis](01_sales_funnel.sql/)
 
 2.*Traffic Source*: 
+
 The result shows customers gained from each traffic source, alongside 
 their path through the sales funnel. This is essential to pinpoint traffic 
 sources with strong potential to convert to purchase, versus those that 
 do not convert efficiently.
 
+<img width="790" height="153" alt="Screenshot 2026-12-30 170837" src="https://github.com/user-attachments/assets/262c176f-a29b-42ea-b24b-0f31ebfb6e8f" />
+
 The finding indicates that email has the highest conversion efficiency (62% view-to-cart, 
 33% overall), despite driving the lowest volume of the four sources. 
 Social drives strong traffic (1,253 views) but converts worst (only 13% 
-overall), making it the weakest channel per visitor. Sunday and Monday 
-bring the highest average users across all traffic sources, while 
-Thursday sees the lowest.
+overall), making it the weakest channel per visitor.
+Sunday and Monday bring the highest average users across all traffic sources, while Thursday is the lowest.
+
+<img width="529" height="188" alt="Screenshot 2026-12-30 171119" src="https://github.com/user-attachments/assets/db0d7766-abed-4dc1-a886-748ac17fde73" />
+
 
 **Recommendation:** Prioritize email and paid_ads for growth, as they 
 convert most efficiently, email in particular punches above its 
@@ -133,17 +92,26 @@ mismatch, or traffic quality) before increasing spend there. Schedule
 campaigns and promotions around Sunday–Monday to capture peak traffic.
 
 **File:** [Traffic Source Analysis](02_traffic_source.sql/)
+
 3.*Time to Conversion*:
 
 There is no problem with the time taken at the funnel stages as it takes only average of 24 mins to execute.
 
+**File:**[Time Conversion Analysis](03_time_conversion.sql/)
+
 4.*Revenue and Order Analysis*: 
+
+This analysis tracks overall revenue, order volume, and per-unit 
+monetization metrics over the last 30 days, to understand how 
+efficiently traffic is being converted into revenue.
 
 Out of 4,268 visitors, 708 converted to buyers 
 (~16.6% conversion), generating $76,037.93 in revenue at an average 
 order value of $107.40. Revenue per visitor stands at $17.82, showing 
 meaningful room to grow either the conversion rate or the visitor base.
+
 **File:** [Revenue Trend Analysis](04_revenue_trend.sql/)
+
 ## What I Learnt
 
 - **Complex Querying:** I strengthened advanced SQL skills, including 

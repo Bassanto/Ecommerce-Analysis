@@ -95,6 +95,8 @@ campaigns and promotions around Sunday–Monday to capture peak traffic.
 
 3.*Time to Conversion*:
 
+<img width="577" height="104" alt="Screenshot 2026-12-30 183124" src="https://github.com/user-attachments/assets/ccb2ba65-610b-4498-98b2-8233199021e8" />
+
 There is no problem with the time taken at the funnel stages as it takes only average of 24 mins to execute.
 
 **File:**[Time Conversion Analysis](03_time_conversion.sql/)
@@ -104,6 +106,9 @@ There is no problem with the time taken at the funnel stages as it takes only av
 This analysis tracks overall revenue, order volume, and per-unit 
 monetization metrics over the last 30 days, to understand how 
 efficiently traffic is being converted into revenue.
+
+<img width="429" height="78" alt="Screenshot 2026-12-30 181851" src="https://github.com/user-attachments/assets/770b0ba3-b94b-4d91-a617-667cfdfdaf0e" />
+
 
 Out of 4,268 visitors, 708 converted to buyers 
 (~16.6% conversion), generating $76,037.93 in revenue at an average 
